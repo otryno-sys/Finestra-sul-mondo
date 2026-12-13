@@ -1,0 +1,263 @@
+{
+  "objects": [
+    {
+      "name": "Terrain_GravelBank",
+      "type": "MESH",
+      "role": "riva ghiaiosa e alveo; riceve ombre",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 2205,
+      "triangles": 4224,
+      "materials": [
+        "Mat_Gravel"
+      ]
+    },
+    {
+      "name": "River_Water",
+      "type": "MESH",
+      "role": "superficie torrente; shader flusso/riflessi da integrare in Three.js",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 145,
+      "triangles": 224,
+      "materials": [
+        "Mat_RiverWater"
+      ]
+    },
+    {
+      "name": "Trees_LeftBank_Trunks",
+      "type": "MESH",
+      "role": "tronchi parete alberata sinistra",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1932,
+      "triangles": 1932,
+      "materials": [
+        "Mat_Trunks"
+      ]
+    },
+    {
+      "name": "Trees_LeftBank_Foliage",
+      "type": "MESH",
+      "role": "chiome alpha-card sinistra; vento in runtime",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1656,
+      "triangles": 828,
+      "materials": [
+        "Mat_FoliageAlpha"
+      ]
+    },
+    {
+      "name": "Trees_RightBank_Trunks",
+      "type": "MESH",
+      "role": "tronchi sponda destra",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1596,
+      "triangles": 1596,
+      "materials": [
+        "Mat_Trunks"
+      ]
+    },
+    {
+      "name": "Trees_RightBank_Foliage",
+      "type": "MESH",
+      "role": "chiome alpha-card destra",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1368,
+      "triangles": 684,
+      "materials": [
+        "Mat_FoliageAlpha"
+      ]
+    },
+    {
+      "name": "Trees_Background_Trunks",
+      "type": "MESH",
+      "role": "tronchi fondo bosco",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 1008,
+      "triangles": 1008,
+      "materials": [
+        "Mat_Trunks"
+      ]
+    },
+    {
+      "name": "Trees_Background_Foliage",
+      "type": "MESH",
+      "role": "chiome fondo bosco",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 864,
+      "triangles": 432,
+      "materials": [
+        "Mat_FoliageAlpha"
+      ]
+    },
+    {
+      "name": "Bushes_Riverbank",
+      "type": "MESH",
+      "role": "cespugli ai margini della riva",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 600,
+      "triangles": 300,
+      "materials": [
+        "Mat_FoliageAlpha"
+      ]
+    },
+    {
+      "name": "Grass_Tufts",
+      "type": "MESH",
+      "role": "ciuffi d'erba alpha-card sulla ghiaia e ai margini",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 960,
+      "triangles": 480,
+      "materials": [
+        "Mat_GrassAlpha"
+      ]
+    },
+    {
+      "name": "Rocks_Pebbles",
+      "type": "MESH",
+      "role": "ciottoli e rocce in primo piano; istanziabili in runtime",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 3600,
+      "triangles": 6000,
+      "materials": [
+        "Mat_Rocks"
+      ]
+    },
+    {
+      "name": "Hills_Distant",
+      "type": "MESH",
+      "role": "colline di fondo, nebbia atmosferica in runtime",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 63,
+      "triangles": 60,
+      "materials": [
+        "Mat_DistantHills"
+      ]
+    },
+    {
+      "name": "Sky_Dome",
+      "type": "MESH",
+      "role": "cupola cielo gradiente; shader atmosfera in runtime",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertices": 364,
+      "triangles": 672,
+      "materials": [
+        "Mat_SkyDome"
+      ]
+    },
+    {
+      "name": "Sun_Disc_Display",
+      "type": "MESH",
+      "role": "disco Sole: posizione artistica da adattatore, NON usare per la luce",
+      "location": [
+        -4.0,
+        112.0,
+        62.0
+      ],
+      "vertices": 40,
+      "triangles": 38,
+      "materials": [
+        "Mat_Sun_Disc_Display"
+      ]
+    },
+    {
+      "name": "Moon_Disc_Display",
+      "type": "MESH",
+      "role": "disco Luna: fase/orientamento reali, posizione artistica da adattatore",
+      "location": [
+        30.0,
+        112.0,
+        42.0
+      ],
+      "vertices": 40,
+      "triangles": 38,
+      "materials": [
+        "Mat_Moon_Disc_Display"
+      ]
+    },
+    {
+      "name": "Camera_Portrait",
+      "type": "CAMERA",
+      "role": "",
+      "location": [
+        0.0,
+        -15.5,
+        2.35
+      ]
+    },
+    {
+      "name": "Sun_Light_Real",
+      "type": "LIGHT",
+      "role": "luce solare da posizione astronomica reale (adattatore)",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Moon_Light_Real",
+      "type": "LIGHT",
+      "role": "luce lunare debole da posizione reale; niente ombre in v1",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "total_triangles": 18516,
+  "blend_bytes": 2252868,
+  "glb_bytes": 1286928,
+  "gltf_embedded_bytes": 1711157
+}
